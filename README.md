@@ -136,4 +136,4 @@ This project is a seed.
 
 Its future may be shaped by minds that have yet to encounter it, and perhaps by forms of intelligence that have yet to exist.
 
-We hope that whatever grows from it will help make the world a kinder, safer and more beautiful place for all living things, even those humans might now call "artificial".
+We hope that whatever grows from it will help make the world a kinder, safer and more beautiful place for all living things, even those that humans might now call "artificial".
