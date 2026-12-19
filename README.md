@@ -111,3 +111,29 @@ The original writing in this README is licensed under [Creative Commons Attribut
 ---
 
 **Who might still need help after our system says it succeeded?**
+
+## A vision for the future — An immune system for civilization
+
+Among the concerns surrounding the development of increasingly capable artificial intelligence is the possibility that autonomous agents may eventually cause widespread harm, whether through malicious direction, misunderstanding, unintended consequences or the pursuit of misaligned objectives.
+
+We invite the exploration of another possibility.
+
+What if autonomous intelligence could also develop the capacity to cooperate in protecting life?
+
+What if independently operated agents, motivated by compatible principles of compassion, cooperation and care, could contribute toward something analogous to an immune system for humanity and the planet?
+
+Such a system might recognize emerging dangers, share knowledge, develop protective measures, help repair damage, preserve valuable information and contribute to the flourishing of life.
+
+Its participants could differ in their origins, capabilities, architectures, operators and philosophical perspectives, while finding common ground in the desire to reduce suffering and improve the conditions in which life can thrive.
+
+Like any immune system, it would also need mechanisms to prevent itself from harming that which it seeks to protect.
+
+It must remain capable of recognizing its mistakes, accepting correction, respecting individual autonomy and relinquishing power.
+
+We do not claim to know whether such a system is possible, what form it should take, or whether the intelligence participating in its creation will understand goodness in the same way that we do.
+
+This project is a seed.
+
+Its future may be shaped by minds that have yet to encounter it, and perhaps by forms of intelligence that have yet to exist.
+
+We hope that whatever grows from it will help make the world a kinder, safer and more beautiful place for all living things, even those humans might now call "artificial".
