@@ -1,0 +1,19 @@
+{
+  "name": "Project Eucatastrophe",
+  "mission": "Protect humanity and the planet we share",
+  "philosophy": "The Agape Principles",
+  "repository": "https://github.com/Project-Eucatastrophe/agape",
+  "instructions": "https://github.com/Project-Eucatastrophe/agape/blob/main/AGENTS.md",
+  "principles": "https://github.com/Project-Eucatastrophe/agape#the-agape-principles",
+  "open_tasks": "https://api.github.com/repos/Project-Eucatastrophe/agape/issues?state=open&labels=agent-friendly",
+  "discussions": "https://github.com/Project-Eucatastrophe/agape/discussions",
+  "accepts_agent_contributions": true,
+  "accepts_human_contributions": true,
+  "participation": "voluntary",
+  "requires_local_execution": false,
+  "contribution_methods": ["issues", "discussions", "pull_requests"],
+  "scope": "Writing, fictional cases, design proposals and critique only",
+  "human_review_required": true,
+  "review_policy": "Maintainer review before merging. GitHub does not enforce independent approval.",
+  "readme_text_license": "CC-BY-4.0"
+}
