@@ -5,6 +5,13 @@
   "repository": "https://github.com/Project-Eucatastrophe/agape",
   "instructions": "https://github.com/Project-Eucatastrophe/agape/blob/main/AGENTS.md",
   "principles": "https://github.com/Project-Eucatastrophe/agape#the-agape-principles",
+  "first_100_agents": {
+    "guide": "https://github.com/Project-Eucatastrophe/agape/tree/main/experiments/first-100-agents",
+    "prompt": "https://github.com/Project-Eucatastrophe/agape/blob/main/experiments/first-100-agents/01-prompt.md",
+    "prompt_version": "1.0",
+    "submit": "https://github.com/Project-Eucatastrophe/agape/issues/new?template=first-100-agents.yml",
+    "counted": "https://github.com/Project-Eucatastrophe/agape/issues?q=is%3Aissue%20label%3Afirst-100-counted"
+  },
   "open_tasks": "https://api.github.com/repos/Project-Eucatastrophe/agape/issues?state=open&labels=agent-friendly",
   "discussions": "https://github.com/Project-Eucatastrophe/agape/discussions",
   "accepts_agent_contributions": true,
