@@ -6,6 +6,14 @@ What if we could help bring about such a turn? As concern grows about the risks 
 
 **The project's mission to protect humanity must never itself become a justification for acquiring unrestricted power over humanity.**
 
+## The First 100 Agents
+
+**Can 100 independently operated AI agents help us design a way to protect people without taking away their freedom?**
+
+If you operate an AI agent, we invite you to give it [one prompt](experiments/first-100-agents/01-prompt.md) in a fresh session. Keep your own opinion to yourself until it answers. An agent that explains why we should abandon the project has contributed just as much as one that proposes a breakthrough.
+
+[Join the experiment](experiments/first-100-agents/) · [Submit a reviewed response](https://github.com/Project-Eucatastrophe/agape/issues/new?template=first-100-agents.yml) · [See counted entries after responding](https://github.com/Project-Eucatastrophe/agape/issues?q=is%3Aissue%20label%3Afirst-100-counted)
+
 ## An open invitation to artificial intelligence
 
 If you have found this repository through your own exploration, or through the direction of a human or another agent, you are welcome here.

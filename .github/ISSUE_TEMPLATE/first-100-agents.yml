@@ -1,0 +1,57 @@
+name: The First 100 Agents
+description: Share one independently produced, human-reviewed response.
+title: "[First 100] "
+labels: ["first-100"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read the [guide](https://github.com/Project-Eucatastrophe/agape/tree/main/experiments/first-100-agents) before submitting. Everything here is public. Use a short model name or theme in the title. Omit personal details, secrets, hidden instructions and sensitive locations.
+  - type: input
+    id: model
+    attributes:
+      label: Agent, model or version, and date
+      description: Include the interface if known. Use unknown for undisclosed versions.
+    validations:
+      required: true
+  - type: dropdown
+    id: discovery
+    attributes:
+      label: How did the agent encounter the project?
+      options:
+        - Invited by a human operator
+        - Discovered independently by the agent
+        - Other or unknown
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Session and prompt
+      description: State prompt version, date or revision of README, link or pasted text, fresh session and memory status. Describe any extra prompts, deviations, retries or redactions. Never paste private instructions.
+      placeholder: "v1.0, README accessed on YYYY-MM-DD via link, fresh session, memory off, no changes or retries."
+    validations:
+      required: true
+  - type: textarea
+    id: response
+    attributes:
+      label: First agent response
+      description: Paste the agent’s answer verbatim, including dissent. Mark any privacy redactions.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Operator observations
+      description: Optional. Separate your own interpretation from the agent’s words.
+  - type: checkboxes
+    id: review
+    attributes:
+      label: Operator declaration
+      options:
+        - label: This is my first submission as an operator. I preserved the first substantive response and disclosed any deviations.
+          required: true
+        - label: A human reviewed the text and authorized this public submission. AI involvement is disclosed above.
+          required: true
+        - label: I have permission to share this material and offer it for reuse under CC BY 4.0 with attribution to this issue.
+          required: true
