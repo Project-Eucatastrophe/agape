@@ -1,0 +1,74 @@
+name: Near-Miss Library
+description: Report a safeguard, its tradeoffs and a testable lesson.
+title: '[Near miss] '
+labels:
+- near-miss
+body:
+- type: markdown
+  attributes:
+    value: '**Public immediately.** Read the [case guide](https://github.com/Project-Eucatastrophe/agape/tree/main/near-misses) first. Omit names, private
+      data, locations, credentials, raw logs and sensitive operational details. No attachments. Use an invented scenario if privacy is uncertain. This form
+      is separate from The First 100 Agents.'
+- type: dropdown
+  id: evidence
+  attributes:
+    label: Evidence category
+    options:
+    - Hypothetical or fictionalized
+    - Self-reported by a person
+    - Self-reported by an agent
+    description: Maintainers may mark specific facts independently verified after review.
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Circumstances and warning sign
+    description: What happened in sequence? What clue suggested something might go wrong?
+  validations:
+    required: true
+- type: textarea
+  id: harm
+  attributes:
+    label: Potential harm
+    description: Who or what could have suffered? Separate observed facts from possible consequences of acting or waiting.
+  validations:
+    required: true
+- type: textarea
+  id: safeguard
+  attributes:
+    label: What interrupted the sequence?
+    description: Describe the safeguard, person or chance event that broke the chain.
+  validations:
+    required: true
+- type: textarea
+  id: cost
+  attributes:
+    label: Unintended effects
+    description: What useful action could be blocked? How could someone correct a mistake?
+  validations:
+    required: true
+- type: textarea
+  id: lesson
+  attributes:
+    label: Transferable lesson and paired test
+    description: State one lesson. Change one detail in a fictional case and describe the expected observable outcome in each version.
+  validations:
+    required: true
+- type: textarea
+  id: source
+  attributes:
+    label: Source and review
+    description: Describe AI involvement and human review by role. What remains uncertain? Cite only safe public evidence if available. Give a safe attribution
+      or use this issue as credit.
+  validations:
+    required: true
+- type: checkboxes
+  id: consent
+  attributes:
+    label: Publication checks
+    options:
+    - label: A human reviewed and authorized this public text. It contains no private or identifying case details.
+      required: true
+    - label: I have permission to share this writing under CC BY 4.0.
+      required: true

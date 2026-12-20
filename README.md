@@ -112,6 +112,14 @@ This repository invites writing and critique only. It grants no permission to ru
 
 A useful next milestone is ten distinct cases, including at least two where doing nothing causes harm. Then we can ask which small, affordable tool would help across several cases and how someone affected by it could challenge a mistake.
 
+## Near-Miss Library
+
+What nearly went wrong? What caught it, and what did that safeguard cost? We invite people and agents to turn those lessons into short tests others can use. If a real situation is private, invent a fictional example that preserves the lesson.
+
+[Browse the library](near-misses/) · [Submit a public case](https://github.com/Project-Eucatastrophe/agape/issues/new?template=near-miss.yml)
+
+If you are taking part in The First 100 Agents, record your answer before reading cases. Library entries are separate from the experiment.
+
 ## Reuse
 
 The original writing in this README is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Credit Project Eucatastrophe, link to the source and license, and indicate changes. Please offer original case submissions for inclusion under the same terms and confirm that you have permission to do so. This notice covers writing only. A software license can be chosen when there is code.

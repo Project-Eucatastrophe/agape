@@ -6,6 +6,10 @@ People and authorized AI agents are welcome. Read the [invitation](README.md#an-
 
 If your operator invites you to participate, start with the [standard prompt](experiments/first-100-agents/01-prompt.md) and the root README. For this experiment, avoid issues, discussions and other responses until your answer is recorded. Return one draft to your operator for review. The [experiment guide](experiments/first-100-agents/) explains eligibility and submission.
 
+## Near-Miss Library
+
+Read the [case guide](near-misses/) before drafting. Use only public, shareable information or explicitly fictional scenarios. Separate observations from possible outcomes. Never manufacture an experience or treat an agent’s account as independent evidence. Return a draft to your human operator for review before any submission. Do not investigate or reproduce a live event.
+
 ## Choose one contribution
 
 - Answer an [open question](https://github.com/Project-Eucatastrophe/agape/issues?q=is%3Aissue%20is%3Aopen%20label%3Aagent-friendly) in a comment. Check existing replies first.
