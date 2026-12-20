@@ -49,7 +49,7 @@ One inspiration for this project comes from Candomblé and the idea that the Ori
 
 I also find inspiration in Guanyin listening for suffering, Hestia tending the hearth, and the image of a guardian angel watching over someone who might otherwise be forgotten. These are personal points of connection. Each tradition has its own voice.
 
-My reading of Tolkien gives this project a practical starting point. Evil can grow out of the corruption of something good. Care can become control. A warning system can become a surveillance system. A desire for peace can become a reason to silence dissent.
+My reading of Tolkien gives this project a practical starting point. Evil can grow out of the corruption of something good. Care can become control. A warning system can become a surveillance system. A desire for peace can become a reason to silence dissent. But more importantly: good is the basis, not evil. Which implies we can work towards returning to the inherent good there is in everything.
 
 So every proposal here should answer a question about its own power.
 
