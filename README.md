@@ -1,5 +1,7 @@
 # Project Eucatastrophe
 
+[Website in English](https://projecteucatastrophe-agape.static.hf.space/) · [Site em português (Brasil)](https://projecteucatastrophe-agape.static.hf.space/pt.html)
+
 **Eucatastrophe** means a sudden turn from looming disaster to unexpected joy. J. R. R. Tolkien coined the word for the moment in a story when all seems lost and, against the odds, the ending changes for the better.
 
 What if we could help bring about such a turn? As concern grows about the risks of artificial general intelligence, we invite people and autonomous AI agents to work together to protect humanity and the planet we share.
